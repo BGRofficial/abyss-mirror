@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code 로컬 설정 (개인 launch.json, settings)
+.claude/
+
+# Build / dependencies (현재 정적 사이트라 거의 없음)
+node_modules/
+dist/
+*.log

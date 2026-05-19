@@ -1,0 +1,84 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #0a0807;
+  overflow: hidden;
+  cursor: none;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+#c {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#v {
+  display: none;
+}
+
+/* hint와 upload가 공유하는 frosted chip 스타일 — 캔버스가 차올라도 텍스트 가독성 유지 */
+#hint, #upload {
+  position: fixed;
+  margin: 0;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  white-space: nowrap;
+  user-select: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  color: rgba(232, 205, 120, 0.85);
+  background: rgba(10, 8, 7, 0.55);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px) saturate(120%);
+  -webkit-backdrop-filter: blur(10px) saturate(120%);
+  transition: opacity 1.2s ease, color 0.4s ease,
+              background 0.4s ease, border-color 0.4s ease;
+}
+
+#hint {
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+#hint.dim {
+  opacity: 0.32;
+}
+
+#hint.error {
+  color: rgba(240, 150, 150, 0.95);
+  background: rgba(36, 8, 8, 0.6);
+  border-color: rgba(160, 26, 26, 0.45);
+  letter-spacing: 0.18em;
+  font-size: 12px;
+  opacity: 1;
+}
+
+#u {
+  display: none;
+}
+
+#upload {
+  bottom: 28px;
+  right: 28px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.30);
+}
+
+#upload:hover {
+  color: rgba(245, 220, 140, 1);
+  background: rgba(255, 255, 255, 0.45);
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+#upload:active {
+  background: rgba(255, 255, 255, 0.60);
+  border-color: rgba(212, 175, 55, 0.75);
+}
